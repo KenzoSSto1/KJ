@@ -1,4 +1,4 @@
---Here ya go!
+--dont copy this script
 
 local player = game.Players.LocalPlayer.Character
 local maybe = player.MeshPartAccessory
@@ -2375,4 +2375,5 @@ LW.C0=clerp(LW.C0,cf(-1.5,0.5,0 - 0.5 * math.cos(sine / 6))*angles(math.rad(0 + 
 end
 end
 end
+
 end
